@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050914"/><stop offset="1" stop-color="#0B1B2C"/></linearGradient><radialGradient id="gl"><stop stop-color="#64E7A8" stop-opacity=".28"/><stop offset="1" stop-color="#64E7A8" stop-opacity="0"/></radialGradient><pattern id="p" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#64E7A8" stroke-opacity=".09" fill="none"/></pattern></defs>
+<rect width="900" height="470" rx="24" fill="url(#bg)"/><rect width="900" height="470" rx="24" fill="url(#p)"/><ellipse cx="700" cy="220" rx="300" ry="250" fill="url(#gl)"/>
+<path d="M34 65h160l28 28h130M866 65H706l-28 28H548M34 400h140l28-28h150M866 400H726l-28-28H578" fill="none" stroke="#64E7A8" stroke-opacity=".35" stroke-width="2"/>
+<g transform="translate(690 228)" fill="none" stroke="#64E7A8" stroke-width="4"><circle r="112" stroke-opacity=".22"/><circle r="90" stroke-dasharray="12 8"/><circle r="62" stroke-opacity=".75"/><circle r="34" stroke-opacity=".6"/><path d="M0-110v30M0 80v30M-110 0h30M80 0h30"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="66" y="100" fill="#64E7A8" font-size="17" letter-spacing="6">ANDROID • VOICE • AGENTS</text><text x="66" y="210" fill="#F2FAFF" font-size="47" font-weight="700">JARVIS PRO</text><text x="66" y="258" fill="#B6CBD7" font-size="21">Flutter • Dart • Native Android integrations</text><text x="66" y="385" fill="#7F9CAC" font-size="14" letter-spacing="4">MOKSHITH REDDY  /  JARVIS LABS</text></g>
+<text x="690" y="248" text-anchor="middle" font-family="Arial" font-size="64" font-weight="700" fill="#64E7A8">A</text>
+</svg>

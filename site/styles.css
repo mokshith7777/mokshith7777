@@ -123,3 +123,10 @@ body.overdrive .progress-track span{background:var(--red);box-shadow:0 0 12px va
 @media(max-width:850px){.topbar{position:relative;flex-wrap:wrap;height:auto;min-height:76px;padding:12px 5vw;gap:12px}.topbar nav{order:3;width:100%;justify-content:space-between;overflow-x:auto;padding:5px 0}.mode-toggle{margin-left:auto}.hero{min-height:auto;padding-bottom:70px}.scroll-cue{bottom:20px}.architecture{grid-template-columns:1fr}.architecture-core{width:min(260px,70vw);margin:auto}.architecture-nodes{grid-template-columns:repeat(2,1fr)}.matrix-panel{grid-template-columns:1fr}.process-line{flex-wrap:wrap;justify-content:center}.process-line>i{display:none}.process-line div{width:28%;padding:12px;border:1px solid var(--line)}}
 @media(max-width:600px){.live{display:none}.topbar nav{gap:16px}.topbar nav a{white-space:nowrap}.mode-toggle{font-size:8px}.project-grid,.stack-grid,.priority-grid,.education-grid{grid-template-columns:1fr}.project-card{min-height:290px}.architecture-nodes{grid-template-columns:1fr}.service-grid,.principles{grid-template-columns:1fr 1fr}.service-grid article{min-height:190px;padding:15px}.matrix-visual{grid-template-columns:1fr}.matrix-visual span:last-child{grid-column:auto}.process-line{display:grid;grid-template-columns:repeat(2,1fr)}.process-line div{width:auto}.stats-grid{grid-template-columns:1fr}.stats-grid .wide-stat{grid-column:auto}.identity-strip{flex-direction:column}.contact-actions{width:100%}.contact-panel{margin:35px 5vw 65px;padding:28px 22px}.contact-panel:after{font-size:220px;right:-4%}.system-identity{font-size:7px;line-height:1.8}.scroll-cue{font-size:7px}}
 @media(prefers-reduced-motion:reduce){.architecture-core,.orbit-orbit{animation:none!important}}
+
+.card-actions{position:absolute;bottom:22px;left:25px;right:20px;display:flex;gap:18px;flex-wrap:wrap;z-index:4}
+.card-actions a{color:var(--cyan);font:600 8px var(--display);letter-spacing:1.1px}
+.card-actions a:hover{color:#fff;text-shadow:0 0 12px var(--cyan)}
+.profile-views{margin-top:12px;opacity:.85}
+.profile-views img{max-width:100%;height:auto}
+@media(max-width:600px){.card-actions{gap:12px}.card-actions a{font-size:7px}}

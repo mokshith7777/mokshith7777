@@ -92,7 +92,8 @@
   }, { passive: true });
 
   window.addEventListener('pointerout', e => {
-    if (e.target && e.target.matches && e.target.matches('.project-card, .stack-panel, .service-grid article')) e.target.style.transform = '';
+    const card = e.target && e.target.closest ? e.target.closest('.project-card, .stack-panel, .service-grid article') : null;
+    if (card && (!e.relatedTarget || !card.contains(e.relatedTarget))) card.style.transform = '';
   }, { passive: true });
   window.addEventListener('pointerleave', () => {
     pointer.x = pointer.y = -1000;

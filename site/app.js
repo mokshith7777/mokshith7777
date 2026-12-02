@@ -49,12 +49,17 @@
         }
       }
     }
-    if (!reduceMotion) frame = requestAnimationFrame(draw);
+  }
+
+  function animate() {
+    if (!visible || reduceMotion || !ctx) { frame = 0; return; }
+    draw();
+    frame = requestAnimationFrame(animate);
   }
 
   function startAnimation() {
     if (!visible || reduceMotion || frame || !ctx) return;
-    frame = requestAnimationFrame(function loop() { frame = 0; draw(); });
+    frame = requestAnimationFrame(animate);
   }
   function stopAnimation() {
     if (frame) cancelAnimationFrame(frame);

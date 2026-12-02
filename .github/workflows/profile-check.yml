@@ -1,0 +1,34 @@
+name: Validate profile assets
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "assets/**"
+      - "scripts/validate_profile.py"
+      - ".github/workflows/profile-check.yml"
+  pull_request:
+    paths:
+      - "README.md"
+      - "assets/**"
+      - "scripts/validate_profile.py"
+      - ".github/workflows/profile-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Check README and SVG assets
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate local profile assets
+        run: python scripts/validate_profile.py

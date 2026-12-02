@@ -8,6 +8,8 @@
 
 <img src="assets/jarvis-hero-v2.svg" alt="Mokshith Reddy | JARVIS — cinematic developer identity" width="100%" />
 
+<img src="assets/jarvis-terminal.svg" alt="JARVIS developer terminal boot sequence" width="100%" />
+
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=2600&pause=850&color=00E5FF&center=true&vCenter=true&width=850&lines=AI+%26+Full-Stack+Developer;Android+%26+Automation+Builder;Designing+the+JARVIS+Ecosystem;Engineering+Intelligence.+Building+What+Comes+Next." alt="Animated JARVIS introduction" />
 </a>
@@ -156,6 +158,10 @@ Technologies I have worked with across projects and experiments. This is a recor
 
 **Additional implementation exposure:** Firestore, REST APIs, native Android integrations, local development environments and CI/CD workflows.
 
+<div align="center">
+<img src="assets/engineering-matrix.svg" alt="Visual matrix of AI, web, Android, backend and delivery engineering domains" width="100%" />
+</div>
+
 ## 04 / THE JARVIS SYSTEM VISION
 
 My long-term engineering direction is to connect these layers into one coherent assistant experience. This is a roadmap, not a claim that every component is already implemented.
@@ -238,6 +244,14 @@ I aim to work with clear requirements, realistic milestones, transparent communi
 </div>
 
 <sub>Statistics and contribution widgets are provided by external services and may occasionally be unavailable or delayed.</sub>
+
+### Contribution activity — animated build
+
+The contribution animation is generated automatically each day by GitHub Actions. It appears after the first successful workflow run.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/mokshith7777/mokshith7777/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution graph" width="100%" />
+</div>
 
 ## 08 / EDUCATION
 

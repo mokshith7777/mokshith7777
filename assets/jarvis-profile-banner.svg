@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+<title id="title">Mokshith Reddy | JARVIS</title>
+<desc id="desc">Cinematic futuristic technology banner with cyan holographic interface, crimson ambient light, a central arc reactor motif, and a dark midnight background.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03060D"/><stop offset=".55" stop-color="#071426"/><stop offset="1" stop-color="#090912"/></linearGradient>
+  <radialGradient id="cyanGlow"><stop stop-color="#00E5FF" stop-opacity=".34"/><stop offset="1" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+  <radialGradient id="redGlow"><stop stop-color="#FF1744" stop-opacity=".25"/><stop offset="1" stop-color="#FF1744" stop-opacity="0"/></radialGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00E5FF" stop-opacity="0"/><stop offset=".5" stop-color="#00E5FF" stop-opacity=".85"/><stop offset="1" stop-color="#00E5FF" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#3CCDEB" stroke-opacity=".09" stroke-width="1"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="32"/></filter>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="520" fill="url(#bg)"/>
+<rect width="1600" height="520" fill="url(#grid)"/>
+<ellipse cx="320" cy="160" rx="420" ry="260" fill="url(#cyanGlow)" filter="url(#blur)"/>
+<ellipse cx="1350" cy="410" rx="420" ry="250" fill="url(#redGlow)" filter="url(#blur)"/>
+<g fill="none" stroke="#00DDF5" stroke-opacity=".28">
+  <path d="M0 90H270L330 150H480M1600 95H1350L1290 155H1160"/>
+  <path d="M0 430H250L310 370H430M1600 430H1370L1310 370H1170"/>
+  <path d="M80 0V82L140 142M1520 0V82L1460 142"/>
+  <circle cx="250" cy="260" r="115" stroke-dasharray="3 12"/><circle cx="1350" cy="260" r="115" stroke-dasharray="3 12"/>
+</g>
+<g transform="translate(800 248)" fill="none" filter="url(#glow)">
+  <circle r="108" stroke="#00E5FF" stroke-opacity=".18" stroke-width="2"/>
+  <circle r="88" stroke="#00E5FF" stroke-width="2" stroke-dasharray="14 8"/>
+  <circle r="66" stroke="#00E5FF" stroke-opacity=".75" stroke-width="3"/>
+  <circle r="44" stroke="#DDFBFF" stroke-opacity=".8" stroke-width="1.5"/>
+  <path d="M0-104V-82M0 82V104M-104 0H-82M82 0H104M-74-74L-58-58M74-74L58-58M-74 74L-58 58M74 74L58 58" stroke="#00E5FF" stroke-width="3"/>
+  <path d="M-22-14L0-28L22-14V14L0 28L-22 14Z" fill="#00DDF5" fill-opacity=".18" stroke="#B7F8FF" stroke-width="2"/>
+  <path d="M-9 0H9M0-9V9" stroke="#FFFFFF" stroke-width="2"/>
+</g>
+<g fill="#A6F5FF" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+  <text x="800" y="80" font-size="17" letter-spacing="8" opacity=".8">INDEPENDENT DEVELOPER • AI BUILDER</text>
+  <text x="800" y="390" font-size="52" font-weight="700" letter-spacing="5">MOKSHITH REDDY <tspan fill="#00E5FF">| JARVIS</tspan></text>
+  <text x="800" y="438" font-size="19" letter-spacing="3" fill="#E8F7FA">ENGINEERING INTELLIGENCE. TURNING AMBITIOUS IDEAS INTO REALITY.</text>
+  <text x="800" y="477" font-size="13" letter-spacing="5" fill="#FF627B">BUILDING WHAT COMES NEXT</text>
+</g>
+<path d="M140 500H1460" stroke="url(#line)" stroke-width="2"/>
+<g fill="#6CEBFF" opacity=".7"><circle cx="118" cy="176" r="2"/><circle cx="1480" cy="218" r="2"/><circle cx="390" cy="72" r="2"/><circle cx="1220" cy="470" r="2"/><circle cx="560" cy="450" r="1.5"/><circle cx="1050" cy="55" r="1.5"/></g>
+</svg>
